@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211713">
+
+  <title>Restaurante</title>
+
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="CSS/style.css">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+
+<header class="topbar">
+
+    <a class="brand" href="#inicio">
+        <img src="logo.svg" alt="Logo do restaurante" class="brand-logo">
+        <span data-i18n="restaurantName">Seu logo aqui</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+        <a class="active" href="#inicio" data-i18n="navHome">Início</a>
+        <a href="#cardapio" data-i18n="navMenu">Cardápio</a>
+        <a href="#contato" data-i18n="navContact">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <button class="bag-button" id="open-cart" type="button" aria-label="Abrir sacola">
+            <img src="icone%20sacola.svg" alt="" class="bag-icon">
+            <span class="bag-label" data-i18n="bag">Sacola</span>
+            <span class="bag-count" id="bag-count">0</span>
+        </button>
+
+        <div class="language-selector">
+            <label for="language-select" data-i18n="languageLabel">IDIOMA</label>
+
+            <select id="language-select" aria-label="Selecionar idioma">
+                <option value="pt">PT</option>
+                <option value="es">ES</option>
+                <option value="en">EN</option>
+            </select>
+        </div>
+
+    </div>
+
+</header>
+
+
+
+  <main>
+
+    <!-- BANNER PRINCIPAL -->
+
+    <section class="hero" id="inicio">
+
+      <div class="hero-content">
+
+        <p class="eyebrow hero-eyebrow" data-i18n="heroEyebrow">
+          - SEU LOGO AQUI -
+        </p>
+
+        <h1 data-i18n="heroTitle">
+          Tudo fica melhor<br>na brasa.
+        </h1>
+
+        <p class="hero-copy" data-i18n="heroDescription">
+          Carnes no ponto, acompanhamentos da casa e<br class="desktop-break">
+          aquele sabor que só o fogo aceso dá.
+        </p>
+
+        <a class="primary-button hero-button" href="#cardapio">
+          <span data-i18n="heroButton">Ver cardápio</span>
+          <span>↓</span>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- FAVORITOS -->
+
+    <section class="featured section-wrap">
+
+      <div class="section-heading">
+
+        <p class="eyebrow" data-i18n="featuredEyebrow">
+          FAVORITOS DA CASA
+        </p>
+
+        <h2 data-i18n="featuredTitle">
+          Os mais pedidos
+        </h2>
+
+        <p data-i18n="featuredDescription">
+          Três pratos para quem não sabe por onde começar.
+        </p>
+
+      </div>
+
+      <div class="featured-grid" id="featured-grid"></div>
+
+    </section>
+
+
+    <!-- CARDÁPIO -->
+
+    <section class="menu-section section-wrap" id="cardapio">
+
+      <div class="section-heading">
+
+        <p class="eyebrow" data-i18n="menuEyebrow">
+          À MESA
+        </p>
+
+        <h2 data-i18n="menuTitle">
+          Cardápio da casa
+        </h2>
+
+        <p data-i18n="menuDescription">
+          Da brasa à sobremesa, escolha o que vai na sua sacola.
+        </p>
+
+      </div>
+
+      <div class="menu-grid" id="menu-grid"></div>
+
+    </section>
+
+  </main>
+
+
+  <!-- RODAPÉ -->
+
+  <footer id="contato">
+
+    <div class="footer-grid">
+
+      <div>
+
+       <a class="brand footer-brand" href="#inicio">
+  <img src="logo.svg" alt="Logo do restaurante" class="brand-logo">
+  <span data-i18n="restaurantName">Seu logo aqui</span>
+</a>
+
+        <p data-i18n="footerDescription">
+          Comida feita no fogo de verdade.
+        </p>
+
+      </div>
+
+
+      <div>
+
+        <h3>
+
+          <img src="icone%20local.svg" alt="" class="footer-icon">
+
+          <span data-i18n="address">Endereço</span>
+
+        </h3>
+
+        <p>
+          Rua da esquina, 67<br>
+          Endereço - Estado, ES
+        </p>
+
+      </div>
+
+
+      <div>
+
+        <h3>
+
+          <img src="contato.svg" alt="" class="footer-icon">
+
+          <span data-i18n="contact">Contato</span>
+
+        </h3>
+
+        <p>
+          (00) 0000-0000<br>
+          contato@seuexemplo.com
+        </p>
+
+      </div>
+
+
+      <div class="footer-hours">
+
+        <h3>
+
+          <img src="icone horarios.svg" alt="" class="footer-icon">
+
+          <span data-i18n="openingHours">Horário de atendimento</span>
+
+        </h3>
+
+        
+         <p data-i18n="hoursWeekdays">Ter a Sex - 12h às 22h</p>
+         <p data-i18n="hoursWeekend">Sáb e dom - 12h às 23h</p>
+         <p data-i18n="hoursMonday">Segunda - fechado</p>
+        
+
+      </div>
+
+    </div>
+
+
+  <div class="footer-bottom">
+
+    <p>
+        © 2026 <span data-i18n="restaurantName">Seu logo aqui</span>
+    </p>
+
+    <p>
+        <span data-i18n="footerCredit">
+            Restaurante fictício · site produzido por
+        </span>
+        <a href="mailto:guilhermemendesamaral@gmail.com">
+            guilhermemendesamaral@gmail.com
+        </a>
+    </p>
+
+</div>
+
+  </footer>
+
+
+  <!-- SACOLA -->
+
+  <div class="modal-backdrop" id="cart-modal" aria-hidden="true">
+
+    <section class="dialog cart-dialog" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+
+      <button class="close-button" data-close="cart-modal" aria-label="Fechar">×</button>
+
+      <h2 class="dialog-title" id="cart-title">
+
+        <img src="icone%20sacola.svg" alt="" class="title-icon">
+
+        <span data-i18n="yourBag">Sua sacola</span>
+
+      </h2>
+
+      <p class="dialog-subtitle" data-i18n="addedToBag">
+        Prato adicionado à sacola
+      </p>
+
+      <div class="cart-items" id="cart-items"></div>
+
+      <div class="empty-message" id="cart-empty" data-i18n="emptyBag">
+        Sua sacola está vazia. Escolha algo do cardápio!
+      </div>
+
+      <button class="wide-button" id="checkout-button" type="button" disabled data-i18n="placeOrder">
+        Fazer pedido
+      </button>
+
+    </section>
+
+  </div>
+
+
+  <!-- REVISÃO DO PEDIDO -->
+
+  <div class="modal-backdrop" id="review-modal" aria-hidden="true">
+
+    <section class="dialog review-dialog" role="dialog" aria-modal="true" aria-labelledby="review-title">
+
+      <button class="close-button" data-close="review-modal" aria-label="Fechar">×</button>
+
+      <h2 class="dialog-title" id="review-title">
+
+        <img src="icone%20sacola.svg" alt="" class="title-icon">
+
+        <span data-i18n="reviewTitle">Revisão do pedido</span>
+
+      </h2>
+
+      <p class="dialog-subtitle" data-i18n="selectedItems">
+        Itens selecionados
+      </p>
+
+      <div class="review-items" id="review-items"></div>
+
+      <div class="total-row">
+
+        <strong data-i18n="total">Total</strong>
+
+        <span id="review-total">R$ 0,00</span>
+
+      </div>
+
+      <button class="wide-button" id="payment-button" type="button" data-i18n="goPayment">
+        Ir para o pagamento
+      </button>
+
+    </section>
+
+  </div>
+
+
+  <!-- PAGAMENTO -->
+
+  <div class="modal-backdrop" id="payment-modal" aria-hidden="true">
+
+    <section class="dialog payment-dialog" role="dialog" aria-modal="true" aria-labelledby="payment-title">
+
+      <button class="close-button" data-close="payment-modal" aria-label="Fechar">×</button>
+
+      <h2 class="dialog-title" id="payment-title" data-i18n="finishOrder">
+        Finalizar pedido
+      </h2>
+
+      <p class="dialog-subtitle" data-i18n="paymentDescription">
+        Preencha os dados para concluir seu pedido.
+      </p>
+
+
+      <form id="payment-form">
+
+        <label>
+
+          <span data-i18n="yourName">Seu nome</span>
+
+          <input
+            name="name"
+            autocomplete="name"
+            required
+            placeholder="Nome completo"
+            data-i18n-placeholder="fullName"
+          >
+
+        </label>
+
+
+        <label>
+
+          <span data-i18n="phone">Telefone</span>
+
+          <input
+            name="phone"
+            autocomplete="tel"
+            required
+            placeholder="(00) 00000-0000"
+            data-i18n-placeholder="phonePlaceholder"
+          >
+
+        </label>
+
+
+        <label>
+
+          <span data-i18n="deliveryAddress">Endereço de entrega</span>
+
+          <input
+            name="address"
+            autocomplete="street-address"
+            required
+            placeholder="Rua, número e bairro"
+            data-i18n-placeholder="addressPlaceholder"
+          >
+
+        </label>
+
+
+        <label>
+
+          <span data-i18n="paymentMethod">Forma de pagamento</span>
+
+          <select name="payment" required>
+
+            <option value="" data-i18n="selectPayment">Selecione</option>
+
+            <option value="Pix">Pix</option>
+
+            <option value="Cartão na entrega" data-i18n="cardDelivery">
+              Cartão na entrega
+            </option>
+
+            <option value="Dinheiro" data-i18n="cash">
+              Dinheiro
+            </option>
+
+          </select>
+
+        </label>
+
+
+        <button class="wide-button" type="submit" data-i18n="confirmOrder">
+          Confirmar pedido
+        </button>
+
+      </form>
+
+
+      <p class="demo-note" data-i18n="demoNote">
+        Demonstração visual: este site ainda não envia pedidos para um restaurante.
+      </p>
+
+    </section>
+
+  </div>
+
+
+  <!-- NOTIFICAÇÃO -->
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+
+</html>
