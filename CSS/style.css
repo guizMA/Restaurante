@@ -251,3 +251,133 @@ body.modal-open { overflow: hidden; }
     flex-shrink: 0;
     margin: 0;
 }
+/* =================================
+   CABEÇALHO PARA CELULARES
+================================= */
+
+@media (max-width: 768px) {
+
+    .topbar {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-rows: auto auto;
+        gap: 12px;
+        padding: 12px 18px;
+    }
+
+    /* Logo */
+    .brand {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 18px;
+        gap: 8px;
+    }
+
+    .brand-logo {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* Sacola e idioma */
+    .header-actions {
+        grid-column: 2;
+        grid-row: 1;
+        gap: 8px;
+    }
+
+    .bag-button {
+        padding: 8px 10px;
+        gap: 6px;
+        font-size: 13px;
+    }
+
+    .bag-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    /* Seletor de idioma */
+    .language-selector {
+        gap: 2px;
+    }
+
+    .language-selector label {
+        font-size: 9px;
+    }
+
+    .language-selector select {
+        padding: 7px 8px;
+        font-size: 12px;
+    }
+
+    /* Menu de navegação */
+    .main-nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: center;
+        gap: 25px;
+        padding-top: 5px;
+    }
+
+    .main-nav a {
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
+   CELULARES PEQUENOS
+================================= */
+
+@media (max-width: 480px) {
+
+    .topbar {
+        gap: 10px;
+        padding: 10px 12px;
+    }
+
+    .brand {
+        font-size: 15px;
+        gap: 5px;
+    }
+
+    .brand-logo {
+        width: 25px;
+        height: 25px;
+    }
+
+    .header-actions {
+        gap: 5px;
+    }
+
+    .bag-button {
+        padding: 7px;
+        gap: 4px;
+    }
+
+    .bag-label {
+        font-size: 12px;
+    }
+
+    .bag-icon {
+        width: 17px;
+        height: 17px;
+    }
+
+    .language-selector label {
+        font-size: 8px;
+    }
+
+    .language-selector select {
+        padding: 6px;
+        font-size: 11px;
+    }
+
+    .main-nav {
+        gap: 20px;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+    }
+}
